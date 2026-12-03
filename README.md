@@ -1,4 +1,4 @@
-# Tara Glover - Senior Program Management & IT Operations Leader
+# Tara Glover - How I Think, Work, and Collaborate
 
 Hi! This page is intended to help you understand what it might be like to work with me.
 
@@ -38,7 +38,7 @@ Building safety, especially on remote teams, requires intentional mechanics:
 
 ## Communication
 
-**Response time**: I will always do my best to provide immediate responses to emails or messages, even if only to acknowledge that the message had been received. Please don't ever hesitate to reach out for a coffee chat, brainstorming session, or anything else with me!
+**Response time**: I value responsiveness and try to acknowledge messages promptly, even when I can't provide a complete answer immediately. Please don't ever hesitate to reach out for a coffee chat, brainstorming session, or anything else with me!
 
 **Asynchronous communication**: I have a strong preference for asynchronous communication and will default to it when possible. While I recognize the importance of a well-defined meeting, I know that quality work comes from people working concurrently on projects and products at the times that work best for them. 
 
@@ -59,7 +59,15 @@ I deeply value expertise. If you know more than I do about something (and you li
 
 My goal is to clear obstacles, organize all the things, and build and streamline process. In general: to make your (work) life easier, clearer and less stressful. It cannot be overstated how much I value your knowledge and expertise and my desire to learn things from you.  
 
-What's going on in your life doesn't stop just because you're at work. Please don't feel you can't talk about something because it's 'not work related'.
+People bring their whole lives to work, and I recognize that circumstances outside work affect how we show up. I want you to feel comfortable communicating when you need flexibility, support, or simply a little understanding.
+
+## How I Approach New Challenges
+
+I don't expect to walk into a new environment with all the answers. I expect to ask questions, listen carefully, understand the people and processes involved, and learn enough to identify where I can be useful.
+
+I'm naturally curious about how organizations work, why processes evolve the way they do, and where seemingly small changes can make a meaningful difference.
+
+I try to balance analytical rigor with empathy. Data helps us understand what's happening, but conversations help us understand why. The best solutions tend to emerge when we make room for both.
 
 ## Not Found On My Resume
 
@@ -81,9 +89,9 @@ Instagram for our menagerie of furry family and foster animals!
 
 ## Favorites
 
-- **Books**: Catch-22, 100 Years of Solitude, The Godfather, East of Eden, Hail Mary
-- **Movies**: Shawhshank Redemption, Lost in Translation, Jaws, Hard Candy
-- **TV**: Shitts Creek, The Wire, What We Do In The Shadows, Star Trek TNG
+- **Books**: Catch-22, 100 Years of Solitude, The Godfather, East of Eden, Project Hail Mary
+- **Movies**: Alien, Cloverfield, The Shawhshank Redemption, Lost in Translation, Jaws
+- **TV**: Andor, The Pitt, What We Do In The Shadows, Star Trek TNG
 - **Food**: All the bread, dark chocolate, aloo gobi masala
 - **Music**: Beastie Boys, Tribe Called Quest, Rage Against The Machine, Frank Turner; Caveat:  I prefer my live music classical/opera
 - **Comedy**: Ali Wong, Marcello Hernandez, Bowen Yang, John Oliver
@@ -93,6 +101,6 @@ Instagram for our menagerie of furry family and foster animals!
 - I fell down an abandoned well as a child.
 - I was a vegetarian for 10 years and am still a huge animal rights advocate.
 - I'm published in The North American Journal of Psychology and the Journal of Developmental Psychobiology.
-- I have not yet been able to kick the habit of putting 2 spaces after a period.  I'm working on it. Really.
+
 
 
